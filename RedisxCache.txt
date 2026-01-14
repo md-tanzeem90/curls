@@ -1,0 +1,47 @@
+curl --location 'https://api.sunbeltrentals.com/api/v1/web-locations/clearCache' \
+--header 'authority: dev-api.sunbeltrentals.com' \
+--header 'accept: application/json' \
+--header 'accept-language: en-US,en;q=0.9' \
+--header 'channel: WEBAPP' \
+--header 'client_id: 0oa56ipgl8SAfB1kE5d7' \
+--header 'client_secret: 6yNzPOIbav3xJ0XMFRI9cCKjEmqcKXiPVPhQS7eo' \
+--header 'companyid: 0' \
+--header 'content-encoding: application/gzip' \
+--header 'logintoken;' \
+--header 'sec-fetch-dest: empty' \
+--header 'sec-fetch-mode: cors' \
+--header 'sec-fetch-site: same-site' \
+--header 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1' \
+--header 'x-correlation-id: wergghweedcdc' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: __cf_bm=FBzyAD5tzTCvVkCI.z8qgu5Kk_fAsUy0lD_dSZG8wfg-1696860981-0-ATgX3AGAKpQjftWF8D7mqJuJzDXHjW/7xu0iZw6Z1LuZNzU4K/DcvfF8AtOeBLcgFEhq3/NXji2wmx8rSPXpbAQ=' \
+--data '{
+    "cacheIds": [
+        "all-stores-companyId-0-full_store_info-true",
+        "all-stores-companyId-0-full_store_info-false"
+    ]
+}'
+
+curl --location 'https://api.sunbeltrentals.com/api/v1/web-locations/clearCache' \
+--header 'authority: dev-api.sunbeltrentals.com' \
+--header 'accept: application/json' \
+--header 'accept-language: en-US,en;q=0.9' \
+--header 'channel: WEBAPP' \
+--header 'client_id: 0oa56ipgl8SAfB1kE5d7' \
+--header 'client_secret: 6yNzPOIbav3xJ0XMFRI9cCKjEmqcKXiPVPhQS7eo' \
+--header 'companyid: 0' \
+--header 'content-encoding: application/gzip' \
+--header 'logintoken;' \
+--header 'sec-fetch-dest: empty' \
+--header 'sec-fetch-mode: cors' \
+--header 'sec-fetch-site: same-site' \
+--header 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1' \
+--header 'x-correlation-id: wergghweedcdc' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: __cf_bm=FBzyAD5tzTCvVkCI.z8qgu5Kk_fAsUy0lD_dSZG8wfg-1696860981-0-ATgX3AGAKpQjftWF8D7mqJuJzDXHjW/7xu0iZw6Z1LuZNzU4K/DcvfF8AtOeBLcgFEhq3/NXji2wmx8rSPXpbAQ=' \
+--data '{
+    "cacheIds": [
+        "all-stores-companyId-0-full_store_info-true",
+        "all-stores-companyId-0-full_store_info-false"
+    ]
+}'

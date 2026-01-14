@@ -1,0 +1,77 @@
+curl --location 'https://sws.sunbeltrentals.com/api/customer/getcustomerbyemail?email=paul.ray2006%40gmail.com&sourceApp=CustomerMobileApp2021&clientOS=' \
+--header 'clientId: 0ae08c55-eb6d-48da-b755-bd26e2790f10' \
+--header 'clientSecret: 6ece9ada-c382-44d0-b6a4-9bff64c697f4' \
+--header 'Cookie: dtCookie=v_4_srv_3_sn_3771AAE629DB9E31617E1E00DCF4D4B1_perc_100000_ol_0_mul_1_app-3Af0ef15e87f172151_1_app-3A7a091213e3963c5a_1; BIGipServersws.sunbeltrentals.com_HTTP_POOL=1377437706.20480.0000'
+
+
+curl --location 'https://sws.sunbeltrentals.com/api/customer/getcustomerbyemail?email=jojanmathew%40gmail.com&sourceApp=CustomerMobileApp2021&clientOS=' \
+--header 'clientId: 0ae08c55-eb6d-48da-b755-bd26e2790f10' \
+--header 'clientSecret: 6ece9ada-c382-44d0-b6a4-9bff64c697f4' \
+--header 'Cookie: dtCookie=v_4_srv_3_sn_3771AAE629DB9E31617E1E00DCF4D4B1_perc_100000_ol_0_mul_1_app-3Af0ef15e87f172151_1_app-3A7a091213e3963c5a_1; BIGipServersws.sunbeltrentals.com_HTTP_POOL=1377437706.20480.0000'
+
+curl --location --request PUT 'https://sws.sunbeltrentals.com/api/Customer?token=loginToken' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: BIGipServersws.sunbeltrentals.com_HTTP_POOL=1377437706.20480.0000' \
+--data '{
+    "action": "Profile",
+    "userProfile": {
+        
+       
+    },
+    "companyID": 1
+}'
+
+curl --location 'https://sunbeltrentals-ciam.okta.com/api/v1/users/asif9897@gmail.com' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=C870133016C47C10AC3FEA44137B404C; JSESSIONID=A4B2C3628A733A96CE12675CA6A77C18'
+
+curl --location --globoff 'https://sunbeltrentals-ciam.okta.com/api/v1/users/{{OKTA_ID}}' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=21416AD0EDF6637D4FDFB4B776FC2118; JSESSIONID=A4B2C3628A733A96CE12675CA6A77C18' \
+--data-raw '{
+  "profile": {
+    "email": "prof_user_2@dispostable.com",
+    "mobilePhone": "phoneNumber" 
+  }
+}'
+
+curl --location --globoff 'https://sunbeltrentals-ciam.okta.com/api/v1/users/{{OKTA_ID}}' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=21416AD0EDF6637D4FDFB4B776FC2118; JSESSIONID=A4B2C3628A733A96CE12675CA6A77C18' \
+--data-raw '{
+  "profile": {
+    "email": "prof_user_2@dispostable.com",
+    "mobilePhone": "phoneNumber" 
+  }
+}'
+
+curl --location 'https://api.sunbeltrentals.com/api/v1/web-locations/clearCache' \
+--header 'authority: dev-api.sunbeltrentals.com' \
+--header 'accept: application/json' \
+--header 'accept-language: en-US,en;q=0.9' \
+--header 'channel: WEBAPP' \
+--header 'client_id: 0oa56ipgl8SAfB1kE5d7' \
+--header 'client_secret: 6yNzPOIbav3xJ0XMFRI9cCKjEmqcKXiPVPhQS7eo' \
+--header 'companyid: 0' \
+--header 'content-encoding: application/gzip' \
+--header 'logintoken;' \
+--header 'sec-fetch-dest: empty' \
+--header 'sec-fetch-mode: cors' \
+--header 'sec-fetch-site: same-site' \
+--header 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1' \
+--header 'x-correlation-id: wergghweedcdc' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: __cf_bm=FBzyAD5tzTCvVkCI.z8qgu5Kk_fAsUy0lD_dSZG8wfg-1696860981-0-ATgX3AGAKpQjftWF8D7mqJuJzDXHjW/7xu0iZw6Z1LuZNzU4K/DcvfF8AtOeBLcgFEhq3/NXji2wmx8rSPXpbAQ=' \
+--data '{
+    "cacheIds": [
+        "all-stores-companyId-0-full_store_info-true",
+        "all-stores-companyId-0-full_store_info-false"
+    ]
+}'
+

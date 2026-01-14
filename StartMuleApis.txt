@@ -1,0 +1,7 @@
+curl --location --globoff 'https://anypoint.mulesoft.com/cloudhub/api/applications/{{appId}}/status' \
+--header 'Authorization: Bearer b01756dc-253a-4b37-aa11-5bed30972664' \
+--header 'Content-Type: application/json' \
+--header 'x-anypnt-env-id: dac57967-5cb6-48a7-9af7-d2e2dc826a2c' \
+--data '{
+    "status": "start"
+}'

@@ -1,0 +1,5 @@
+curl --location --request GET 'https://accounts.accesscontrol.windows.net/83554dd6-5e5b-4f18-bfeb-28ac380c6519/tokens/OAuth/2' \
+--form 'grant_type="client_credentials"' \
+--form 'client_id="670acb68-3f90-46ac-a3e4-8c45f9b2f8a9"' \
+--form 'client_secret="B68IzePhoNdBo1zSX4XHvwnRxqRBof5tTGpdQXleosI="' \
+--form 'resource="00000003-0000-0ff1-ce00-000000000000/sunbeltrentals.sharepoint.com@83554dd6-5e5b-4f18-bfeb-28ac380c6519"'

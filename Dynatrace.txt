@@ -1,0 +1,9 @@
+curl --location 'https://glt52896.live.dynatrace.com/api/v2/apiTokens' \
+--header 'accept: application/json; charset=utf-8' \
+--header 'Content-Type: application/json; charset=utf-8' \
+--header 'Authorization: Api-Token hFoipnjRTF2lYxpcEAod3' \
+--data '{"name":"wire_cross_count","scopes":["apiTokens.write","DTAQLAccess"]}'
+
+curl --location 'https://glt52896.live.dynatrace.com/api/v1/userSessionQueryLanguage/table?query=select%20DATETIME(starttime%2C%20%27MM-dd%27%2C%20%271d%27)%2C%20count(*)%20AS%20%27Page%20Loads%27%20from%20useraction%20where%20name%20%3D%20%27loading%20of%20page%20%2Ferror%2F%27%20and%20application%20%3D%20%22Prod%20Command%20Center%22%20and%20stringProperties.sitesection%20%3D%20%27aem%27%20GROUP%20BY%20DATETIME(starttime%2C%20%27MM-dd%27%2C%20%271d%27)' \
+--header 'accept: application/json' \
+--header 'Authorization: Api-Token WegfbfRATFSdau5Oj5TMT'

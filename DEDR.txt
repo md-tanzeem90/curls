@@ -1,0 +1,84 @@
+curl --location 'https://api.sunbeltrentals.com/api/v1/oauth2/token' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Cookie: _cfuvid=qvtt6FsI3HNbnYIrE6m9zUP3tPl2bm6V1KIH8KhFXkk-1721927219242-0.0.1.1-604800000' \
+--data-urlencode 'grant_type=client_credentials' \
+--data-urlencode 'client_id=0oa8zy1avsi3UhxsQ5d7' \
+--data-urlencode 'client_secret=4dMeJIXJeCEXH0DBgjMXHEQvQn435TRnFoR5ydEt' \
+--data-urlencode 'scope=Mulesoft'
+
+
+
+curl --location 'https://api.sunbeltrentals.com/vdos/api/v1/orders/messaging/vdos_orders_dynamicexchange/messages' \
+--header 'Content-Type: application/json' \
+--header 'x-correlation-id: sumanth1' \
+--header 'companyId: 01' \
+--header 'Authorization: Bearer eyJraWQiOiJEQjRsVjg5VXhkdnBYUnNsbHd3QTlScUlwc2luVDI5bk1wLW91cFN0eDhVIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkxNWG91SnM2UVVaYjcySW11UGxLR1NPeHBiSmxlVFJpNkVrUEdNai04Q2MiLCJpc3MiOiJodHRwczovL2xvZ2lucHJldmlldy5zdW5iZWx0cmVudGFscy5jb20vb2F1dGgyL2F1czFsZjMyMjZ6N1ZwekF0MWQ3IiwiYXVkIjoiaHR0cHM6Ly93d3cuc3VuYmVsdHJlbnRhbHMuY29tL29rdGEvdmVuZG9ycyIsImlhdCI6MTcyMjAwMzU2MSwiZXhwIjoxNzIyMDA0NDYxLCJjaWQiOiIwb2E2MHVyYW12VGIzcGg5eTFkNyIsInNjcCI6WyJNdWxlc29mdCJdLCJzdWIiOiIwb2E2MHVyYW12VGIzcGg5eTFkNyJ9.ggg0C6rSJRMNKEpH6iQVtkl8yekds0Lr9P4zjG8LB0fXJsHWthuYjpMjCJQ5hbDos1ap_DlRuHZ0U1RER7LTpQSn18uh9EZR_uoE6zep6ObQlAOWO7YgVijCK5-tPOKHArSk92St8av_I6-ieJMvaRPJvllHXuRtU_EW_Thd7FSza6QpM7xjZ6gi2q2rVFp7IIxYa-6o6-7ppLi2r69WMCRFh9lN6057PHUel-v6Wj8xkj0-TrD8cZQqCwEJKVLeejDiLKZYxD_C_7MnvQXswsDzItoUINYrPBCkftIY08qDnOkNlJ5aDHVVS-n1AtWoJDxPDZRwZ2ITD0W9BlUnXQ' \
+--header 'Cookie: _cfuvid=qvtt6FsI3HNbnYIrE6m9zUP3tPl2bm6V1KIH8KhFXkk-1721927219242-0.0.1.1-604800000' \
+--data-raw '{
+    "companyId": "01",
+    "orgId": "01",
+    "sellingChannel": "SBRINT",
+    "orderId": "087942-12345",
+    "orderType": "ReturnOrder",
+    "orderLines": [
+        {
+            "orderLineId": 1,
+            "customFields": {
+                "extnOriginalDeliverToLocationId": "01-0123"
+            },
+            "locations": [
+                {
+                    "locationId": "RLOC-D00",
+                    "locationType": "VENDOR",
+                    "locationDeliveryMode": "RECEIVE"
+                }
+            ],
+            "addressInfo": [
+                {
+                    "type": "deliverTo",
+                    "address": {
+                        "addressLine1": "8025 Memorial Ln",
+                        "addressLine2": "Ohio Dr",
+                        "city": "Plano",
+                        "state": "TX",
+                        "country": "US",
+                        "zipCode": "77024",
+                        "latitude": 30.687513,
+                        "longitude": -88.171366
+                    },
+                    "contact": {
+                        "firstName": "John",
+                        "lastName": "Doe",
+                        "phone": "+11234567890",
+                        "email": "example@company.com"
+                    }
+                },
+                {
+                    "type": "pickupFrom",
+                    "address": {
+                        "addressLine1": "8025 Memorial Ln",
+                        "addressLine2": "Ohio Dr",
+                        "city": "Plano",
+                        "state": "TX",
+                        "country": "US",
+                        "zipCode": "77024",
+                        "latitude": 50.687513,
+                        "longitude": -48.171366,
+                        "customFields": {
+                            "extnJobsiteName": "Jobsite1",
+                            "extnJobsiteTimezoneId": "America/Los_Angeles",
+                            "extnJobsiteStandardTimezoneOffset": "-30",
+                            "extnJobsiteDaylightSavingTimezoneOffset": "-30"
+                        }
+                    },
+                    "contact": {
+                        "firstName": "John",
+                        "lastName": "Doe",
+                        "phone": "+11234567890",
+                        "email": "example@company.com"
+                    }
+                }
+            ]
+        }
+    ]
+}'

@@ -1,0 +1,1 @@
+curl --location 'http://localhost:8081/download?envID=2abc2ce6-cce6-463b-afaa-a1979e3ffd29&appURL=helloworld-xjs-titanium.us-w2.cloudhub.io&year=2021&month=04&day=27&token=28297036-c7da-43c0-9a8c-15518baa5244'

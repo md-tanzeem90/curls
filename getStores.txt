@@ -1,0 +1,49 @@
+curl --location 'https://api.sunbeltrentals.com/web/api/v1/locations?latitude=35.1495343&longitude=-90.0489801&distance=200' \
+--header 'Accept: application/json' \
+--header 'Accept-Language: en-US,en;q=0.9' \
+--header 'Authorization: Bearer' \
+--header 'Connection: keep-alive' \
+--header 'Content-Encoding: application/gzip' \
+--header 'Origin: https://www.sunbeltrentals.com' \
+--header 'Referer: https://www.sunbeltrentals.com/' \
+--header 'Request-Id: 12323sunbelt' \
+--header 'Sec-Fetch-Dest: empty' \
+--header 'Sec-Fetch-Mode: cors' \
+--header 'Sec-Fetch-Site: same-site' \
+--header 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/104.0.0.0 Safari/537.36' \
+--header 'channel: B2C' \
+--header 'client_id: 0oa56ipgl8SAfB1kE5d7' \
+--header 'client_secret: 6yNzPOIbav3xJ0XMFRI9cCKjEmqcKXiPVPhQS7eo' \
+--header 'companyId: 0' \
+--header 'loginToken;' \
+--header 'sec-ch-ua: "Chromium";v="104", " Not A;Brand";v="99", "Google Chrome";v="104"' \
+--header 'sec-ch-ua-mobile: ?0' \
+--header 'sec-ch-ua-platform: "Windows"' \
+--header 'x-correlation-Id: MjFTyouUs58KLf9oe4yvtln5u5a8536003ecd83287ee4beff'
+
+
+curl --location 'https://api.sunbeltrentals.com/web/api/v1/locations?latitude=35.0277847&longitude=-89.9346659&distance=200' \
+--header 'Accept: application/json' \
+--header 'Accept-Language: en-US,en;q=0.9' \
+--header 'Authorization: Bearer' \
+--header 'Connection: keep-alive' \
+--header 'Content-Encoding: application/gzip' \
+--header 'Origin: https://www.sunbeltrentals.com' \
+--header 'Referer: https://www.sunbeltrentals.com/' \
+--header 'Request-Id: 12323sunbelt' \
+--header 'Sec-Fetch-Dest: empty' \
+--header 'Sec-Fetch-Mode: cors' \
+--header 'Sec-Fetch-Site: same-site' \
+--header 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/104.0.0.0 Safari/537.36' \
+--header 'channel: B2C' \
+--header 'client_id: 0oa56ipgl8SAfB1kE5d7' \
+--header 'client_secret: 6yNzPOIbav3xJ0XMFRI9cCKjEmqcKXiPVPhQS7eo' \
+--header 'companyId: 0' \
+--header 'loginToken;' \
+--header 'sec-ch-ua: "Chromium";v="104", " Not A;Brand";v="99", "Google Chrome";v="104"' \
+--header 'sec-ch-ua-mobile: ?0' \
+--header 'sec-ch-ua-platform: "Windows"' \
+--header 'x-correlation-Id: MjFTyouUs58KLf9oe4yvtln5u5a8536003ecd8328cb3d34d6'
+
+
+curl --location 'https://sws.sunbeltrentals.com/api/location?state=ALL'

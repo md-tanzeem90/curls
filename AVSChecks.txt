@@ -1,0 +1,33 @@
+curl --location 'https://qa-api.sunbeltrentals.com/sbr-location-api-v2-qa2/api/v2/location/validate' \
+--header 'clientKey: 709367c6eb824328a76f4af92ad60aa5' \
+--header 'clientSecret: 1bf2Db58D82f41b5a9874608D6d2fbf2' \
+--header 'Request-Id: 1263456SunbeltRentals' \
+--header 'Content-Type: application/json' \
+--header 'companyId: 2' \
+--data '{
+  "address": {
+    "address1": "163 Orenda Rd",
+    "address2": "",
+    "city": "Brampton",
+    "state": "ON",
+    "zip" : "L6W 1Z2",
+    "type":"physical"
+  }
+}'
+
+curl --location 'https://api.sunbeltrentals.com/sbr-location-api-v2/api/v2/location/validate' \
+--header 'clientKey: 545e4f15b23d4e3398ce38117b7533a4' \
+--header 'clientSecret: 3787BE2d3d28429686eDba07677e53B6' \
+--header 'Request-Id: 1263456SunbeltRentals' \
+--header 'Content-Type: application/json' \
+--header 'companyId: 2' \
+--data '{
+  "address": {
+    "address1": "163 Orenda Rd",
+    "address2": "",
+    "city": "Brampton",
+    "state": "ON",
+    "zip" : "L6W 1Z2",
+    "type":"physical"
+  }
+}'

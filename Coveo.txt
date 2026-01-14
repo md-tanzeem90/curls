@@ -1,0 +1,12 @@
+curl --location 'https://platform.cloud.coveo.com/rest/search/v2?organizationId=sunbeltrentalsproduction9jbsj6ku' \
+--header 'Authorization: Bearer xx04ad19e1-7f92-43fb-aa01-74e558921baa' \
+--header 'Origin: file://' \
+--header 'Sec-Fetch-Dest: empty' \
+--header 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_16_0) AppleWebKit/537.36 (KHTML, like Gecko) ReactNativeDebugger/0.11.7 Chrome/80.0.3987.165 Electron/8.5.2 Safari/537.36' \
+--header 'Content-Type: application/json' \
+--data-raw '{"locale":"en-US","debug":false,"tab":"default","referrer":"default","timezone":"Asia/Calcutta","visitorId":"106b41f5-5abd-48ea-91cd-8dfa8472c35d","actionsHistory":[],"cq":"@source==\"Dev Sunbelt Rentals Content\"","context":{"website":"en_ca_mobile"},"fieldsToInclude":["author","language","urihash","objecttype","collection","source","permanentid","sfid"],"q":"trailer","enableQuerySyntax":false,"searchHub":"Sunbelt-Commerce-Search","analytics":{"clientId":"106b41f5-5abd-48ea-91cd-8dfa8472c35d","clientTimestamp":"2023-06-19T06:25:41.608Z","documentReferrer":"default","originContext":"Search","actionCause":"interfaceLoad","customData":{"context_website":"en_ca_mobile","coveoHeadlessVersion":"2.10.1"}},"numberOfResults":5,"firstResult":0}'
+
+
+curl --location 'https://platform.cloud.coveo.com/rest/organizations?order=asc&page=0&perPage=100&sortBy=displayName' \
+--header 'accept: */*' \
+--header 'authorization: Bearer x46191846-58cb-47d5-8e91-1f42fa01640f'

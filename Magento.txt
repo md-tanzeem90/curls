@@ -1,0 +1,4 @@
+curl --location 'https://mcprod.sunbeltrentals.com/graphql' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: PHPSESSID=331f80c50252dc2729e9e6056914e291; private_content_version=b3ba4eb33fc3855b36199e691a063fb1' \
+--data '{"query":"{categoryList(filters: {category_uid:{eq:\"OTkx\"}}){name uid position url_path level url_key product_count children{name uid url_path level url_key position product_count children {uid name level url_path url_key position product_count children {uid name level url_path url_key product_count }}}}}","variables":{}}'

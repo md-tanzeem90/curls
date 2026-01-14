@@ -1,0 +1,46 @@
+curl --location 'https://login.microsoftonline.com/blueyonderus.onmicrosoft.com/oauth2/v2.0/token' \
+--header 'Cookie: fpc=AlpBKliOMBZMngRb5wBLrgbA0ZkLAQAAAMsLYtsOAAAA; fpc=At3bIqLCjWpNiqyiTBUH0dDA0ZkLAQAAAG32d90OAAAAWaB8FgEAAAD4-HfdDgAAAA; stsservicecookie=estsfd; x-ms-gateway-slice=estsfd; fpc=At3bIqLCjWpNiqyiTBUH0dBZoHwWAQAAAJ2lleAOAAAAwNGZCwEAAACupZXgDgAAAA; x-ms-gateway-slice=estsfd' \
+--form 'Client_id="6fe0e590-80df-449a-bc21-413f24187b57"' \
+--form 'Client_secret="Ss18Q~oQ7To~GAJhuQrJK3BYd6-144wOJNPH_b5T"' \
+--form 'scope="https://blueyonderus.onmicrosoft.com/69adb04d-658f-4b86-a659-67fe0f23bd1f/.default"' \
+--form 'grant_type="client_credentials"'
+
+curl --location --request PATCH 'https://api.jdadelivers.com/scom/order/v1/orders' \
+--header 'X-Correlation-ID: 16688020855302' \
+--header 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IlhSdmtvOFA3QTNVYVdTblU3Yk05blQwTWpoQSJ9.eyJhdWQiOiI2OWFkYjA0ZC02NThmLTRiODYtYTY1OS02N2ZlMGYyM2JkMWYiLCJpc3MiOiJodHRwczovL2xvZ2luLm1pY3Jvc29mdG9ubGluZS5jb20vZmEzZTBiNmUtYjJjYy00Njc4LWI4MmItNzIwZWIxOWU3ZDI4L3YyLjAiLCJpYXQiOjE3MDk1ODMyNzMsIm5iZiI6MTcwOTU4MzI3MywiZXhwIjoxNzA5NTg3MTczLCJhaW8iOiJBU1FBMi84V0FBQUE0V3FhUTVEb3ByZXBjcmlGaWpMOStlVTJ0YkZLM2FTNHhVdnpab3poem9zPSIsImF6cCI6IjZmZTBlNTkwLTgwZGYtNDQ5YS1iYzIxLTQxM2YyNDE4N2I1NyIsImF6cGFjciI6IjEiLCJvaWQiOiIyYTNiMDg1NS1iMjQxLTQ1NDUtYTRiNy0xZjc0MTdhMTU5ZGQiLCJyaCI6IjAuQVI0QWJncy0tc3l5ZUVhNEszSU9zWjU5S0Uyd3JXbVBaWVpMcGxsbl9nOGp2UjhlQUFBLiIsInJvbGVzIjpbImRlZmF1bHQiXSwic3ViIjoiMmEzYjA4NTUtYjI0MS00NTQ1LWE0YjctMWY3NDE3YTE1OWRkIiwidGlkIjoiZmEzZTBiNmUtYjJjYy00Njc4LWI4MmItNzIwZWIxOWU3ZDI4IiwidXRpIjoiV2k3VWZ4R0xQVW1ia3BrWnJtTkdBQSIsInZlciI6IjIuMCJ9.FTWKMeJ86q3-bF5T07AdZmHzmjfcpZA58_L9nv25paVIZ5bJQBLaEZ2Ok2gw4FKCVdx_71EOD0QJXWa8JbAlmmd106RWLVxCQTYLqehzOcsjqafX_74nZt7b8JmEPIm_hvNoYFQ0FtT_IZjI6jJocdH94mv9xDPlz1S5B8BfiI2FpwcYH9igzfxB40f7Y8VWp1UO5fcmiX5PyS-w8Dhslp4Bu_X2OiDXmHiL25o73H1v4jJdaeXfty_JVmB52Mtc7_IfIdOdbVxT05f3XbNowCTZ50fhsQBxVO-V66J8bfMtWOaxpJzg9Qw65CwVcPA0xIEtexICbGQyBnYn-0BfyA' \
+--header 'Content-Type: application/json' \
+--data '{
+    "action": "FILL",
+    "updateUser": "CBEZDEK",
+    "orgId": "01",
+    "sellingChannel": "SBRINT",
+    "orderType": "ReservationOrder",
+    "orderId": "150892076",
+    "customFields": {
+        "extnCloseNonRentalLines": true
+    },
+    "orderLines": [
+        {
+            "orderLineId": 1958368,
+            "action": "UPDATE",
+            "stateTransitions": {
+                "FILL": [
+                    {
+                        "quantity": 1
+                    }
+                ]
+            }
+        },
+        {
+            "orderLineId": 1958370,
+            "action": "UPDATE",
+            "stateTransitions": {
+                "FILL": [
+                    {
+                        "quantity": 1
+                    }
+                ]
+            }
+        }
+    ]
+}'

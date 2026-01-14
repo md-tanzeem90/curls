@@ -1,0 +1,73 @@
+curl --location 'https://sunbeltrentals.splunkcloud.com:8089/services/search/jobs' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: Basic dGVzdF91c2VyX2xhbmRvbjpYNmFaVXB5VFJxVW5TJDROQ2s1Jg==' \
+--header 'Cookie: session_id_8443=155fb868f8a7cdf62ba554900c808b6ee4718ade' \
+--data-urlencode 'search=search index="sbr_mulesoftdata_prod" host="esi-prod" source="sbr-rentalorders-inbound-sf-app-v1" "COMPLETION_METADATA*"| sort -_time | dedup message.correlationId
+
+	| appendpipe [stats count]
+
+	| eval message = if(count == 0, "No logs for this time period!", "")
+
+	| table 
+
+	"message.content.entitytId",
+	"message.content.status"
+	"message.message"
+	"_time",
+	|rename
+
+    
+
+	"message.content.entitytId" as orderId
+
+"message.content.status" as status
+
+ ' \
+--data-urlencode 'earliest_time=-1m' \
+--data-urlencode 'latest_time=now'
+
+
+curl --location 'https://sunbeltrentals.splunkcloud.com:8089/services/search/jobs/1744129801.163338/results' \
+--header 'Authorization: Basic dGVzdF91c2VyX2xhbmRvbjpYNmFaVXB5VFJxVW5TJDROQ2s1Jg==' \
+--header 'Cookie: session_id_8443=155fb868f8a7cdf62ba554900c808b6ee4718ade'
+
+curl --location 'https://sunbeltrentals.splunkcloud.com:8089/services/search/jobs' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: Basic c3ZjX3Byb2RzdXBwb3J0X2V4cG9ydDpFeHBvcnRzQDM0NQ==' \
+--header 'Cookie: session_id_8443=155fb868f8a7cdf62ba554900c808b6ee4718ade' \
+--data-urlencode 'search=search index="sbr_mulesoftdata_prod" host="esi-prod" source="sbr-rentalorders-inbound-sf-app-v1" "COMPLETION_METADATA*"| sort -_time | dedup message.correlationId
+	| appendpipe [stats count]
+	| eval message = if(count == 0, "No logs for this time period!", "")
+	| table 
+	"message.content.entitytId",
+	"message.content.status"
+	"message.message"
+	"_time",
+	|rename
+    
+	"message.content.entitytId" as orderId
+"message.content.status" as status' \
+--data-urlencode 'earliest_time=-5m' \
+--data-urlencode 'latest_time=now'
+
+curl --location 'https://sunbeltrentals.splunkcloud.com:8089/services/saved/searches/Test%20Bitbucket' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: Basic c3ZjX3Byb2RzdXBwb3J0X2V4cG9ydDpFeHBvcnRzQDM0NQ==' \
+--header 'Cookie: session_id_8443=155fb868f8a7cdf62ba554900c808b6ee4718ade'
+
+curl --location 'https://sunbeltrentals.splunkcloud.com:8089/servicesNS/test_user_landon/search/saved/searches/Test%20Bitbucket' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header 'Authorization: Basic dGVzdF91c2VyX2xhbmRvbjpYNmFaVXB5VFJxVW5TJDROQ2s1Jg==' \
+--header 'Cookie: session_id_8443=155fb868f8a7cdf62ba554900c808b6ee4718ade' \
+--data-urlencode 'qualifiedSearch=index="sbr_mulesoftdata_prod" host="esi-prod" source IN (sbr-sharepoint-auth-sapi-v1) "API: COMPLETED mod"'
+
+curl --location --request POST 'https://sunbeltrentals.splunkcloud.com:8089/servicesNS/test_user_landon/search/saved/searches/Test%20Bitbucket/_reload' \
+--header 'Authorization: Basic c3ZjX3Byb2RzdXBwb3J0X2V4cG9ydDpFeHBvcnRzQDM0NQ==' \
+--header 'Cookie: session_id_8443=155fb868f8a7cdf62ba554900c808b6ee4718ade'
+
+curl --location --request POST 'https://sunbeltrentals.splunkcloud.com:8089/servicesNS/test_user_landon/search/saved/searches/Test%20Bitbucket/dispatch' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--header '--data-urlencode: trigger_reason=manual' \
+--header 'Authorization: Basic dGVzdF91c2VyX2xhbmRvbjpYNmFaVXB5VFJxVW5TJDROQ2s1Jg==' \
+--header 'Cookie: session_id_8443=155fb868f8a7cdf62ba554900c808b6ee4718ade'
+

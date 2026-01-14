@@ -1,0 +1,112 @@
+curl --location 'https://sunbeltrentals-ciam.okta.com/api/v1/users/Jalan.Cochran@sunbeltrentals.com
+' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=775CC0410787125CB57E79AE986FCEEE; JSESSIONID=9C619AEF5D7629BC27E6B3E351F95E95'
+
+
+curl --location 'http://sunbeltrentals-ciam.okta.com/api/v1/users/00u2ek9s1w8ciWPms5d7/factors?activate=true' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--data-raw '{
+  "factorType": "email",
+  "provider": "OKTA",
+  "profile": {
+    "email": "Jalan.Cochran@sunbeltrentals.com
+"
+  }
+}'
+
+curl --location 'https://sunbeltrentals-ciam.okta.com/api/v1/users/ps_kishore@yahoo.com' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=775CC0410787125CB57E79AE986FCEEE; JSESSIONID=A4B2C3628A733A96CE12675CA6A77C18'
+
+curl --location 'https://sunbeltrentals-ciam.oktapreview.com/api/v1/users/tuesdaystagedtoactive@yopmail.com' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00QhWaX8rAy6tg6zhrdCrHActk7w5DcEF8gi5AWbWg' \
+--header 'Cookie: JSESSIONID=775CC0410787125CB57E79AE986FCEEE'
+
+curl --location 'https://sunbeltrentals-ciam.okta.com/api/v1/users/00u1mpfiujTns7BJ35d7/factors' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=3E2334C6FB8FC7D2EFBCD3F0CE2ED6EC; JSESSIONID=A4B2C3628A733A96CE12675CA6A77C18'
+
+curl --location 'https://sunbeltrentals-ciam.okta.com/api/v1/users/00u1mpfiujTns7BJ35d7/factors' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=3E2334C6FB8FC7D2EFBCD3F0CE2ED6EC; JSESSIONID=A4B2C3628A733A96CE12675CA6A77C18'
+
+curl --location 'http://sunbeltrentals-ciam.okta.com/api/v1/users/00u2ek9s1w8ciWPms5d7/factors?activate=true' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'JSESSIONID: 3E2334C6FB8FC7D2EFBCD3F0CE2ED6EC' \
+--data-raw '{
+  "factorType": "Email",
+  "provider": "OKTA",
+  "profile": {
+    "email": "Jalan.Cochran@sunbeltrentals.com"
+  }
+}'
+
+curl --location --request POST 'https://sunbeltrentals-ciam.oktapreview.com/api/v1/users/paul.ray2006@gmail.com/lifecycle/activate?sendEmail=false' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00QhWaX8rAy6tg6zhrdCrHActk7w5DcEF8gi5AWbWg' \
+--header 'Cookie: JSESSIONID=775CC0410787125CB57E79AE986FCEEE'
+
+curl --location --request POST 'https://sunbeltrentals-ciam.okta.com/api/v1/users/paul.ray2006@gmail.com/lifecycle/activate?sendEmail=false' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=775CC0410787125CB57E79AE986FCEEE; JSESSIONID=A4B2C3628A733A96CE12675CA6A77C18'
+
+curl --location 'https://sunbeltrentals-ciam.okta.com/api/v1/users/paul.ray2006@gmail.com' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=775CC0410787125CB57E79AE986FCEEE; JSESSIONID=A4B2C3628A733A96CE12675CA6A77C18'
+
+curl --location --globoff 'https://sunbeltrentals-ciam.oktapreview.com/api/v1/users/{{UserName}}' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00QhWaX8rAy6tg6zhrdCrHActk7w5DcEF8gi5AWbWg' \
+--header 'Cookie: JSESSIONID=947E31BE80FCD691838D4C72DCFD4A8B; JSESSIONID=6AF66EE87C2366E25DABB323F116F9E9' \
+--data '{
+
+  "profile": {
+
+    "userGuid": "{{Guid}}"
+
+  }
+
+}'
+
+curl --location --globoff 'https://sunbeltrentals-ciam.okta.com/api/v1/users/{{UserName}}' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=775CC0410787125CB57E79AE986FCEEE; JSESSIONID=A4B2C3628A733A96CE12675CA6A77C18' \
+--data '{
+
+  "profile": {
+
+    "userGuid": "{{Guid}}"
+
+  }
+
+}'
+
+curl --location 'https://sunbeltrentals-ciam.okta.com/api/v1/users/kellie.baird@sunbeltrentals.com' \
+--header 'Accept: application/json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: SSWS 00vHuwYiMlmGhRGiyIn8GUDYinXTZep7sjtmIJz0gD' \
+--header 'Cookie: JSESSIONID=C870133016C47C10AC3FEA44137B404C; JSESSIONID=8AC1EE145FFF073F498BDA7B93D7DC97; JSESSIONID=CBCF0B1B72038296DF88878B8F96A337' \
+--data ''

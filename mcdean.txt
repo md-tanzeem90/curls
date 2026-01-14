@@ -1,0 +1,36 @@
+curl --location 'https://sws.sunbeltrentals.com:443/api/mcdean/Reserves' \
+--header 'x-token: 314734eb-e0e9-4d6d-b81b-aebc9b8f29b7' \
+--header 'Content-Type: application/json' \
+--header 'Cookie: __cf_bm=O6vvldx5rKoLJQGy6Z_16cM.5pwXOxLKE3hv9C6QgQU-1739395672-1.0.1.1-fK8DgVfZn6t5GEk7U88lHFZn7OpsTU.4g5Om9IrFY2JiANVSdknc9GYPwKA.FLOw.ow4EJkjmuyPxqVQdwSs3g; _cfuvid=0V0i0JX3F5gU.H.brRk7BuCIZrWW55xDal..JcvrD6I-1739291679176-0.0.1.1-604800000; BIGipServersws.sunbeltrentals.com_HTTP_POOL=1377437706.20480.0000' \
+--data-raw '{
+    "accountId": 104041,
+    "transType": "R",
+    "email": "Michael.Lamberton@MCDEAN.COM",
+    "jobsiteId": "1.0.244MSA.PZ2",
+    "address1": "7232 E ELLIOT RD",
+    "address2": null,
+    "city": "MESA",
+    "state": "AZ",
+    "zip": "85212",
+    "poNumber": "99044451",
+    "startDateTime": "2025-02-20T08:00:00",
+    "returnDateTime": "2025-03-28T08:00:00",
+    "delivery": "N",
+    "pickup": "N",
+    "pickupFirm": "N",
+    "rpp": "N",
+    "emailPDF": "Y",
+    "transSource": "Web",
+    "jobContactName": "Michael Lamberton",
+    "jobContactPhone": "5712096500",
+    "eqpCount": 1,
+    "creditCardToken": {
+        "id": "0284500324469099",
+        "expirationDate": "0227",
+        "pvId": "001"
+    },
+    "eqpDetails": [
+        "200-7200-1"
+    ],
+    "comment": null
+}'
